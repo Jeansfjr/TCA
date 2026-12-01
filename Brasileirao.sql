@@ -69,3 +69,10 @@ CREATE TABLE cartao (
     minuto INT NOT NULL CHECK(minuto BETWEEN 1 AND 90),
     cor VARCHAR(8) NOT NULL CHECK(cor IN ('Amarelo', 'Vermelho'))
 );
+
+CREATE TABLE premios_posicao (
+    posicao INT PRIMARY KEY,
+    acesso VARCHAR(30) NOT NULL,
+    pagamento BIGINT NOT NULL,
+    rebaixamento VARCHAR(3) NOT NULL
+);
