@@ -19,7 +19,7 @@ premiações, com um menu onde o usuário escolhe o que quer ver.
 ## O que o projeto tem
 
 - **Banco de dados:** 8 tabelas principais (`estadio`, `clube`, `temporada`, `treinador`,
-  `jogador`, `partida`, `gol` e `cartao`), com chaves primárias, chaves estrangeiras e regras
+  `jogador`, `partida`, `gol` , `cartao` e `premios_posicao`), com chaves primárias, chaves estrangeiras e regras
   de validação (`CHECK`, `UNIQUE`).
 - **Consultas SQL:** `JOIN`, `GROUP BY`, `HAVING`, subconsultas e views.
 - **Site:** menu com abas, classificação, artilheiros, jogos por rodada, informações dos
